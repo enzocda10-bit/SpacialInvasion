@@ -78869,6 +78869,77 @@ Transform:
     type: 3}
   m_PrefabInstance: {fileID: 1166726537}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1167244181
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1167244183}
+  - component: {fileID: 1167244182}
+  m_Layer: 0
+  m_Name: Intro Cutscene
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1167244182
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1167244181}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 48c309e5cfdbdf2468e079c40374c3fe, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  loadNextSceneOnEnd: 0
+  nextScene: 
+  allowSkip: 1
+  music: {fileID: 8300000, guid: 9a04e3543eaca434a94e09a03eb6a707, type: 3}
+  musicVolume: 0.6
+  alienSound: {fileID: 8300000, guid: 6dbe9552a85903c4a8da427cbbf9a605, type: 3}
+  sfxVolume: 0.9
+  sirenVolume: 0.1
+  sirenOverride: {fileID: 0}
+  alertTitle: ALERTA VERMELHO
+  alertSubtitle: "INVAS\xC3O DETECTADA A BORDO"
+  lineArrival: "Sem aviso, uma for\xE7a alien\xEDgena invadiu a nave."
+  lineSectors: Em poucos minutos, eles tomaram todos os setores.
+  lineEverywhere: "Agora est\xE3o por toda parte..."
+  lineHunt: "...ca\xE7ando qualquer sobrevivente."
+  lineBoss: "No cora\xE7\xE3o da nave, o l\xEDder deles aguarda."
+  bossTitle: 
+  bossSubtitle: "L\xCDDER DA INVAS\xC3O"
+  missionTitle: "SUA MISS\xC3O"
+  missionLines:
+  - "Elimine os alien\xEDgenas que invadiram a nave"
+  - "Derrote o Comandante Alien\xEDgena"
+  missionFooter: Retome a nave. Boa sorte, soldado.
+  skipText: "[ESPA\xC7O]  PULAR"
+  cameraRadius: 0.3
+  minCameraHeight: 0.45
+  debugLog: 0
+--- !u!4 &1167244183
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1167244181}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1168887296
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -88143,7 +88214,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4c057e4710c704e4ba3734bb2f7d64be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  maxHealth: 100
+  maxHealth: 115
   healthBarFill: {fileID: 2116640720}
   currentHealth: 0
   deathSound: {fileID: 8300000, guid: b152740d936cbb1429f9425de7fd97d3, type: 3}
@@ -145176,3 +145247,4 @@ SceneRoots:
   - {fileID: 1504229156}
   - {fileID: 2085566109}
   - {fileID: 1187382793}
+  - {fileID: 1167244183}
